@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+torch
+pdfplumber
+python-docx
+pillow
+pytesseract
+scikit-learn
