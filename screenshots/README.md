@@ -11,9 +11,7 @@ Add genuine screenshots captured from the running application and notebook. The 
 | `application-preview.png` | Main application interface or dashboard |
 | `resume-upload.png` | Resume upload and document-processing interface |
 | `candidate-ranking.png` | Candidate ranking results with similarity scores |
-| `resume-preview.png` | Resume preview and candidate details (use sample or anonymized data) |
-| `evaluation-results.png` | Actual evaluation charts, such as Top-K analysis or retrieval-time results |
-| `system-architecture.png` | System architecture diagram |
+
 
 ## Adding Screenshots
 
