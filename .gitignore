@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and candidate information
+data/
+data.zip
+*.csv
+*.bin
+*.index
+*.faiss
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
